@@ -1,1 +1,1 @@
-Welcome to the reading wiki!
+[ページ一覧](https://github.com/dddosaka/reading_ddd_report/wiki/_pages)
