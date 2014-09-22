@@ -12,7 +12,7 @@ http://dddosaka.doorkeeper.jp/events/14611
 
 |theme| speaker | links|
 |:-----------|:-----------|:-----------|
-| - DSLを学ぶ - 設定式によるルールの表現を試す |@kuma_nana|http://www.slideshare.net/kumamidori/140921-dddosaka-lttalk |
+| <nowrap>- DSLを学ぶ - 設定式によるルールの表現を試す</nowrap> |@kuma_nana|http://www.slideshare.net/kumamidori/140921-dddosaka-lttalk |
 |  |@kawakawa| | 
 | Draw with Rails |@ogomr| [ブログ記事](http://ogom.github.io/2014/09/21/dddosaka011.html)<br/>[speakerdeckスライド](https://speakerdeck.com/ogom/draw-with-rails) | 
 |  |@akipii| [ブログ記事](http://forza.cocolog-nifty.com/blog/2014/09/11erp-dddosaka-.html)<br/>[slideshareスライド](http://www.slideshare.net/akipii.oga/ddd-osaka-ogawa20140921) |
