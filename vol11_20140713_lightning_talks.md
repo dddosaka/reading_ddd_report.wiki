@@ -1,4 +1,4 @@
-# 第9回ドメイン駆動設計読書会@大阪　最終回 Lightning Talks
+# 第11回ドメイン駆動設計読書会@大阪　最終回 Lightning Talks
 
 ## 開催概要
 
