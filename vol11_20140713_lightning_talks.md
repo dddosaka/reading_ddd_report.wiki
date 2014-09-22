@@ -10,14 +10,14 @@ http://dddosaka.doorkeeper.jp/events/14611
 
 公開する場合のみ、発表資料等のリンクをこちらへ随時どうぞ。
 
-|theme| speaker | links|
-|:-----------|:-----------|:-----------|
-| <nowrap>- DSLを学ぶ - 設定式によるルールの表現を試す</nowrap> |@kuma_nana|http://www.slideshare.net/kumamidori/140921-dddosaka-lttalk |
-|  |@kawakawa| | 
-| Draw with Rails |@ogomr| [ブログ記事](http://ogom.github.io/2014/09/21/dddosaka011.html)<br/>[speakerdeckスライド](https://speakerdeck.com/ogom/draw-with-rails) | 
-|  |@akipii| [ブログ記事](http://forza.cocolog-nifty.com/blog/2014/09/11erp-dddosaka-.html)<br/>[slideshareスライド](http://www.slideshare.net/akipii.oga/ddd-osaka-ogawa20140921) |
-|  |@takagi|  | 
-|  |@hidenorigoto|  | 
+|theme, speaker | links|
+|:--------------|:-----------|
+| - DSLを学ぶ - 設定式によるルールの表現を試す (@kuma_nana) |http://www.slideshare.net/kumamidori/140921-dddosaka-lttalk |
+|  @kawakawa| | 
+| Draw with Rails (@ogomr) | [ブログ記事](http://ogom.github.io/2014/09/21/dddosaka011.html)<br/>[speakerdeckスライド](https://speakerdeck.com/ogom/draw-with-rails) | 
+| ドメイン駆動設計で気づいたこと～権利の概念とERP分析への適用 (@akipii) | [ブログ記事](http://forza.cocolog-nifty.com/blog/2014/09/11erp-dddosaka-.html)<br/>[slideshareスライド](http://www.slideshare.net/akipii.oga/ddd-osaka-ogawa20140921) |
+|  @takagi|  | 
+|  @hidenorigoto|  | 
 
 ## 今後について
 
