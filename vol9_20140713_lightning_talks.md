@@ -1,0 +1,25 @@
+# 第9回ドメイン駆動設計読書会@大阪　最終回 Lightning Talks
+
+## 開催概要
+
+* 日時：2014/9/21 14:00 - 17:00
+* 場所：市民交流センターひがしよどがわ 403
+http://dddosaka.doorkeeper.jp/events/14611
+
+## LT発表
+
+公開する場合のみ、発表資料等のリンクをこちらへ随時どうぞ。
+
+|theme| speaker | links|
+|:-----------|:-----------|:-----------|
+| - DSLを学ぶ - 設定式によるルールの表現を試す |@kuma_nana|http://www.slideshare.net/kumamidori/140921-dddosaka-lttalk |
+|  |@kawakawa| | 
+| Draw with Rails |@ogomr| [ブログ記事](http://ogom.github.io/2014/09/21/dddosaka011.html)<br/>[speakerdeckスライド](https://speakerdeck.com/ogom/draw-with-rails) | 
+|  |@akipii| [ブログ記事](http://forza.cocolog-nifty.com/blog/2014/09/11erp-dddosaka-.html)<br/>[slideshareスライド](http://www.slideshare.net/akipii.oga/ddd-osaka-ogawa20140921) |
+|  |@takagi|  | 
+|  |@hidenorigoto|  | 
+
+## 今後について
+
+来年くらいにテーマを変えて設計勉強会をまた企画すると思います
+
