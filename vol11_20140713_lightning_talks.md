@@ -13,7 +13,7 @@ http://dddosaka.doorkeeper.jp/events/14611
 |theme, speaker | links|
 |:--------------|:-----------|
 | - DSLを学ぶ - 設定式によるルールの表現を試す (@kuma_nana) |[slideshareスライド](http://www.slideshare.net/kumamidori/140921-dddosaka-lttalk) |
-|  @kawakawa| | 
+|  Base DDD 参考文献を巡る旅([@kawakawa](https://twitter.com/kawakawa))|[slideshareスライド](http://www.slideshare.net/kawakawa__/base-ddd) | 
 | Draw with Rails (@ogomr) | [ブログ記事](http://ogom.github.io/2014/09/21/dddosaka011.html)<br/>[speakerdeckスライド](https://speakerdeck.com/ogom/draw-with-rails) | 
 | ドメイン駆動設計で気づいたこと～権利の概念とERP分析への適用 (@akipii) | [ブログ記事](http://forza.cocolog-nifty.com/blog/2014/09/11erp-dddosaka-.html)<br/>[slideshareスライド](http://www.slideshare.net/akipii.oga/ddd-osaka-ogawa20140921) |
 |  @takagi|  | 
